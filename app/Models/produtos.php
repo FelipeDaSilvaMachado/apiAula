@@ -10,5 +10,5 @@ class produtos extends Model
         'name',
         'marca',
         'preco',
-    ]
+    ];
 }
